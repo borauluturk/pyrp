@@ -1,0 +1,1 @@
+This website is a phishing attempt that closely mimics a legitimate service to steal user credentials. It requests sensitive information such as passwords, email addresses, and credit card numbers under false pretenses. Please take immediate action to protect users from this fraudulent site.

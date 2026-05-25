@@ -1,0 +1,1 @@
+This is a confirmed phishing page that is actively targeting users. The site replicates the login page of a trusted service and collects entered credentials for malicious purposes. Multiple users have already been affected by this scam.

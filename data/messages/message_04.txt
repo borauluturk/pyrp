@@ -1,0 +1,1 @@
+Warning: This URL leads to a malicious phishing website designed to steal personal data. The page closely imitates a legitimate website and tricks visitors into submitting their login credentials, banking details, and other sensitive information.
